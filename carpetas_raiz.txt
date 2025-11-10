@@ -1,0 +1,46 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: E8E0-1478
+
+ Directorio de C:\laragon\www\Gym
+
+10/11/2025  02:26 a.ÿm.    <DIR>          .
+06/11/2025  11:01 p.ÿm.    <DIR>          ..
+14/10/2025  09:34 p.ÿm.               541 .htaccess
+24/07/2025  11:55 a.ÿm.    <DIR>          adminlte3
+14/10/2025  09:34 p.ÿm.    <DIR>          api
+24/07/2025  11:55 a.ÿm.    <DIR>          bootstrap5
+10/11/2025  02:26 a.ÿm.                 0 carpetas_raiz.txt
+10/11/2025  01:51 a.ÿm.    <DIR>          ckeditor
+14/10/2025  09:34 p.ÿm.    <DIR>          colorbox
+14/10/2025  09:34 p.ÿm.             2.515 composer.json
+18/08/2025  08:10 a.ÿm.           233.177 composer.lock
+08/11/2025  10:59 p.ÿm.    <DIR>          controllers
+14/10/2025  09:34 p.ÿm.    <DIR>          css
+10/11/2025  02:00 a.ÿm.    <DIR>          db
+14/10/2025  09:34 p.ÿm.    <DIR>          files
+24/07/2025  11:55 a.ÿm.    <DIR>          font
+24/07/2025  11:55 a.ÿm.    <DIR>          fullcalendar
+24/07/2025  11:55 a.ÿm.    <DIR>          html
+24/07/2025  11:55 a.ÿm.    <DIR>          images
+12/10/2025  07:06 p.ÿm.    <DIR>          include
+14/10/2025  09:34 p.ÿm.             5.378 index.php
+14/10/2025  09:34 p.ÿm.    <DIR>          jquery
+14/10/2025  09:34 p.ÿm.    <DIR>          js
+24/07/2025  11:55 a.ÿm.    <DIR>          lang
+24/07/2025  11:55 a.ÿm.    <DIR>          laravel
+24/07/2025  11:55 a.ÿm.    <DIR>          locale
+14/10/2025  09:34 p.ÿm.    <DIR>          log
+14/10/2025  09:45 p.ÿm.    <DIR>          maker
+08/11/2025  10:59 p.ÿm.    <DIR>          models
+24/07/2025  11:56 a.ÿm.               328 package-lock.json
+14/10/2025  09:34 p.ÿm.               209 package.json
+24/07/2025  11:55 a.ÿm.    <DIR>          plugins
+16/10/2025  10:51 a.ÿm.    <DIR>          reporte
+08/11/2025  10:59 p.ÿm.    <DIR>          src
+14/10/2025  09:34 p.ÿm.    <DIR>          swagger
+24/07/2025  11:55 a.ÿm.    <DIR>          txt
+18/08/2025  08:10 a.ÿm.    <DIR>          vendor
+10/11/2025  01:51 a.ÿm.    <DIR>          views
+14/10/2025  09:34 p.ÿm.             1.075 web.config
+               8 archivos        243.223 bytes
+              31 dirs  230.129.291.264 bytes libres

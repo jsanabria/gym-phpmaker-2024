@@ -1,0 +1,4 @@
+HOST=interasist.com
+PORT=587
+EMAILORIGEN=envios@interasist.com
+PASSWORD=Tomj@vas01
